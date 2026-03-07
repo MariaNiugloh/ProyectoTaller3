@@ -1,3 +1,8 @@
+
+* {
+    box-sizing: border-box;
+}
+
 h1 {
     color: rgb(83, 192, 255);
     font-size: 60px;
@@ -10,4 +15,11 @@ p {
 
 a {
     color: rgb(83, 192, 255);
+}
+
+.section {
+    padding: 20px;
+    margin: 20px 0;
+    border: 0.5px solid #49b6ff;
+    border-radius: 8px;
 }
